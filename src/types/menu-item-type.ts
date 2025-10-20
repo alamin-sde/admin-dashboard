@@ -1,8 +1,8 @@
-import type { LucideProps } from "lucide-react"
+import { LucideProps } from "lucide-react";
 
 export type MenuItemType={
+    name:string,
     icon:React.ForwardRefExoticComponent<Omit<LucideProps, "ref"> & React.RefAttributes<SVGSVGElement>>,
-    label:string,
-    id:string,
-    gradient:string
+    path?:string,
+    subItems?:{name: string; path: string; pro?: boolean; new?: boolean }[]
 }
