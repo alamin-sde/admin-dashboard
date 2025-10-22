@@ -1,10 +1,10 @@
 import Card from "../card/Card";
 
-const EcommerceMetrics=()=>{
-    return(
+const EcommerceMetrics = () => {
+    return (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-             <Card/>
-             <Card/>
+                <Card />
+                <Card />
         </div>
     )
 }

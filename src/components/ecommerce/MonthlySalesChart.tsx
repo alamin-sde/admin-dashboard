@@ -94,17 +94,22 @@ const MonthlySalesChart = () => {
         setIsDropdownOpen(!isDropdownOpen)
 
     }
+    const handleOnClose = () => {
+        setIsDropdownOpen(false)
+    }
+
     return (
-        <div className="bg-gray-400 rounded-2xl p-4">
+        <div className="bg-gray-400 rounded-2xl px-5 pt-5">
             <div className="flex justify-between">
                 <span>Monthly Sales</span>
                 <div className="relative">
                     <button
+                        className="dropdown-toggle"
                         onClick={toggleDropdown}
                     >
                         <EllipsisVertical />
                     </button>
-                    <Dropdown className="bg-purple-400 w-40 p-2 space-y-1 absolute z-50 right-0 mt-2 rounded-xl" isOpen={isDropdownOpen}>
+                    <Dropdown className="bg-purple-400 w-40 p-2 space-y-1 absolute z-50 right-0 mt-2 rounded-xl" isOpen={isDropdownOpen} onClose={handleOnClose}>
                         <DropdownItem className="hover:bg-gray-400 px-2 py-2 rounded-lg">
                             View More
                         </DropdownItem>
